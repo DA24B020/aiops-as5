@@ -1,0 +1,2 @@
+batch=  1: 125.0 req/s, p50=7.9 ms -> 8.0000 ms/row (throughput), 7.9000 ms/row (p50 latency / batch)
+batch=100: 94.0 req/s, p50=9.5 ms -> 0.1064 ms/row (throughput), 0.0950 ms/row (p50 latency / batch)

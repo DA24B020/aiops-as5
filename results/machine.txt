@@ -1,0 +1,7 @@
+CPU cores: 6
+CPU(s):                                  6
+Model name:                              11th Gen Intel(R) Core(TM) i7-11850H @ 2.50GHz
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       2.6Gi       6.0Gi        90Mi       3.5Gi       9.1Gi
+Python 3.13.3
+Linux 7.0.0-38-generic

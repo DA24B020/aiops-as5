@@ -1,0 +1,10 @@
+warm-up: 200 requests sent before the smoke test
+[PASS] 1 valid request returns a finite positive ETA: status=200, prediction=64.9
+[PASS] 2 served model version matches: served='v1', expected='v1'
+[PASS] 3 batch preserves order and matches single calls: batch=[21.1, 219.6, 52.0, 374.4, 116.5] singles=[21.1, 219.6, 52.0, 374.4, 116.5]
+[PASS] 4 sanity: longer distance never gives a shorter ETA: distance 2/10/30/80/150 km -> [18.5, 39.1, 90.7, 219.6, 400.2]
+[PASS] 5 sanity: heavier traffic never shortens the ETA: traffic 0/0.5/1 @50 km -> [129.4, 150.8, 172.2]
+[PASS] 6 invalid input is rejected with 422: hour=30 / infeasible / empty batch -> [422, 422, 422]
+[FAIL] 7 single-row p95 latency within budget: p95=98.2 ms over 100 requests (limit 80.0)
+6/7 checks passed -> NO-GO
+exit code: 1

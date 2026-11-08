@@ -1,0 +1,15 @@
+{
+  "n_requests": 200,
+  "mean_abs_diff_min": 9.48,
+  "pct_diff_gt_10min": 35.0,
+  "prod_p95_ms": 13.22,
+  "cand_p95_ms": 13.28,
+  "prod_versions": [
+    "v1"
+  ],
+  "cand_versions": [
+    "v2"
+  ],
+  "prod_mae_on_these_200": 11.42,
+  "cand_mae_on_these_200": 6.11
+}

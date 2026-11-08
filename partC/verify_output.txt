@@ -1,0 +1,15 @@
+Ray resources: 2.0 CPUs
+Candidate autoscaling_config: {'min_replicas': 1, 'initial_replicas': 1, 'max_replicas': 3, 'target_ongoing_requests': 2, 'upscale_delay_s': 5, 'downscale_delay_s': 30, 'metrics_interval_s': 2, 'look_back_period_s': 10}
+  deployed weight=0.2 in 6.3s
+  deployments: {'EtaProd': 'HEALTHY', 'EtaCandidate': 'HEALTHY', 'Router': 'HEALTHY'}
+[PASS] (a) candidate share within 0.20 +/- 0.04: 208/1000 = 0.208
+[PASS] (b) 200 customers keep their arm on a 2nd call: flips=0, v2 among sample=33
+  deployed weight=0.2 in 10.2s
+[PASS] (c) same arms after identical redeploy: flips=0
+  deployed weight=0.5 in 8.4s
+[PASS] (d) no v2 customer moved back to v1 after 0.2->0.5: moved back=0, newly moved to v2=312, new share=0.520
+[PASS] (e) X-Beta: 1 forces v2 for 50 prod-bucket customers: 50/50 v2; same ids without header -> 10/10 still v1
+
+bucket() example: {'cust-00000': 0.7167, 'cust-00001': 0.8488, 'cust-00002': 0.6835}
+ALL CHECKS PASSED
+[33m(raylet)[0m Task ServeController.graceful_shutdown failed. There are infinite retries remaining, so the task will be retried. Error: The actor is dead because it was killed by `ray.kill`.

@@ -1,0 +1,4 @@
+before move : {'eta_minutes': 64.9, 'model_version': 'v1'}
+alias prod now -> version 2
+after move  : {'eta_minutes': 64.9, 'model_version': 'v1'}
+alias prod restored -> version 1

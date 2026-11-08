@@ -1,0 +1,81 @@
+### defaults
+{
+  "criteria": {
+    "mae_gain": {
+      "value": 0.4894,
+      "threshold": 0.03,
+      "pass": true
+    },
+    "latency_p95": {
+      "value": 3.878,
+      "threshold": 10.0,
+      "pass": true
+    },
+    "slice_mae_rush": {
+      "value": -0.564,
+      "threshold": 0.05,
+      "pass": true
+    },
+    "slice_mae_rain": {
+      "value": -0.4592,
+      "threshold": 0.05,
+      "pass": true
+    }
+  },
+  "promote": true,
+  "prod_metrics": {
+    "mae": 11.955,
+    "mae_rush": 19.68,
+    "mae_rain": 11.623,
+    "p95_ms": 3.896
+  },
+  "candidate_metrics": {
+    "mae": 6.105,
+    "mae_rush": 8.58,
+    "mae_rain": 6.285,
+    "p95_ms": 3.878
+  },
+  "thresholds": {}
+}
+
+### min_rel_gain=0.60
+{
+  "criteria": {
+    "mae_gain": {
+      "value": 0.4894,
+      "threshold": 0.6,
+      "pass": false
+    },
+    "latency_p95": {
+      "value": 3.789,
+      "threshold": 10.0,
+      "pass": true
+    },
+    "slice_mae_rush": {
+      "value": -0.564,
+      "threshold": 0.05,
+      "pass": true
+    },
+    "slice_mae_rain": {
+      "value": -0.4592,
+      "threshold": 0.05,
+      "pass": true
+    }
+  },
+  "promote": false,
+  "prod_metrics": {
+    "mae": 11.955,
+    "mae_rush": 19.68,
+    "mae_rain": 11.623,
+    "p95_ms": 3.675
+  },
+  "candidate_metrics": {
+    "mae": 6.105,
+    "mae_rush": 8.58,
+    "mae_rain": 6.285,
+    "p95_ms": 3.789
+  },
+  "thresholds": {
+    "min_rel_gain": 0.6
+  }
+}
